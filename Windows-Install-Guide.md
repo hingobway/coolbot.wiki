@@ -1,4 +1,4 @@
-First, *this is the Windows Install Guide*. You can try to apply it to whatever OS you'd like, but the only one it is meant for is Windows. Specifically, this guide has Windows 10 x64 in mind, but it is very likely to work for Windows 7+. To see other guides, [click here](../home).
+First, *this is the Windows Install Guide*. You can try to apply it to whatever OS you'd like, but the only one it is meant for is Windows. Specifically, this guide has Windows 10 x64 in mind, but it is very likely to work for Windows 7+. To see other guides, [click here](home).
 
 Great, now that that's out of the way, let's get started. Here is what you're going to need to run this bot for yourself.
 
