@@ -4,4 +4,4 @@
 ### Installation Guides
 Probably what you're here for. New OS's will come eventually.
 
-[[Windows]](instguides/windows)
+[\[Windows\]](instguides/windows)
