@@ -9,25 +9,15 @@ Great, now that that's out of the way, let's get started. Here is what you're go
 - [CoolBot Code](https://github.com/hingobway/coolbot/archive/stable.zip). This is a zip, you'll have to extract it into a new folder.
 
 ## 2. Setting up Node
-Just to make this job even harder for you, we haven't included the node packages required for this project into the repository. That means you have to configure it all by yourself. (Just kidding, I'm helping you.)
+We haven't included the node dependencies required for this project. Don't worry, it only takes one command to install everything.
 
-### 2a. Initializing Node
 Inside the folder housing the CoolBot commands, Shift+Right-click and click "Open command window here."
 
-First, type the following command:
+Now, type the following command:
 
-    npm init
-It is now going to prompt you for a lot of things that don't matter in the slightest. (Unless you already know what this is, you're probably capable of doing this without help.) 
-
-Basically, just press enter a bunch of times (probably ~10) until you get another prompt for a command. (No, you don't have to type yes at the end if you don't want to, just power your entering right through that as well.)
-
-### 2b. Installing the Packages
-This part really isn't very hard. All you have to do is go line by line, typing these commands, waiting for the package to install, then moving on to the next one. It can take some time, however.
+    npm install
 
 > **QUICK TIP:**  You very well may get warning messages throughout the installations. As long as they aren't hard errors, it's okay, and to be expected.
 
-Ok, here goes:
-
-    npm install --save discord.js
-    npm install --save discord.js-commando
-    npm install ini
+## 3. Configuration
+Now it's your time to shine. Our code is ready to run, so it's time for the personal touch. At this point, all operating systems converge, so you can continue the guide [here](configuration).
