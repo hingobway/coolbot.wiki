@@ -11,7 +11,7 @@ Great, now that that's out of the way, let's get started. Here is what you're go
 ## 2. Setting up Node
 We haven't included the node dependencies required for this project. Don't worry, it only takes one command to install everything.
 
-Inside the folder housing the CoolBot commands, Shift+Right-click and click "Open command window here."
+Inside the folder housing the CoolBot code, Shift+Right-click and click "Open command window here."
 
 Now, type the following command:
 
