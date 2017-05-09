@@ -32,6 +32,8 @@ The commands:
 > `;done`. Close voting and apply the name.
 > 
 > `;reset`. Resets all nicknames on the server. This one is pretty dangerous, so be careful.
+> 
+> `;cancel`. Cancels current round of ANARCHY.
 
 Pretty simple, right? Right.
 
