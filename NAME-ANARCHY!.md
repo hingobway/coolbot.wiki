@@ -1,6 +1,6 @@
 ## The only original thing CoolBot&trade; can do.
 
-> /*(Originally **ANARCHYbot**)*/ THIS IS A FUTURE FEATURE. Support will come in v1.0.0.
+> <!--(Originally **ANARCHYbot**)--> THIS IS A FUTURE FEATURE. Support will come in v1.0.0.
 
 **NAME ANARCHY!** is a Discord-centric game. It gives a few minutes of total anarchy to the server. Roles, experience, rules-- none of it matter for this.
 
