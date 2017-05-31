@@ -2,7 +2,7 @@ Something that's necessary for doing anything with any discord bot is developer 
 
 ## Enabling
 
-1. In Discord, in the bottom right, click the "User Settings" cog.
+1. In Discord, in the bottom left, click the "User Settings" cog.
 1. Click the "Appearance" tab, and scroll to the bottom.
 1. Turn on the "Developer Mode" option.
 
